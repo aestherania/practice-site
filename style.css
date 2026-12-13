@@ -1,0 +1,78 @@
+/* Our pastel colors, saved with names so we can reuse them */
+:root {
+  --pink: #ffd6e0;
+  --mint: #c9f2e3;
+  --lavender: #e4d9ff;
+  --peach: #ffe5cc;
+  --text: #6b5b7b;
+}
+
+/* The whole page */
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Comic Sans MS", "Trebuchet MS", sans-serif;
+  color: var(--text);
+  background: linear-gradient(135deg, var(--pink), var(--lavender), var(--mint));
+
+  /* Put everything in the middle of the screen */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+/* The white box in the middle */
+.card {
+  background: white;
+  padding: 40px 50px;
+  margin: 20px;
+  max-width: 420px;
+  border-radius: 30px;
+  box-shadow: 0 10px 30px rgba(107, 91, 123, 0.15);
+}
+
+/* The big "hello!" title */
+h1 {
+  font-size: 96px;
+  margin: 0;
+  color: #ff9eb5;
+  text-shadow: 4px 4px 0 var(--lavender);
+}
+
+.subtitle {
+  font-size: 20px;
+  margin-top: 0;
+}
+
+/* The row of little round circles */
+.bubbles {
+  margin: 25px 0;
+}
+
+.bubble {
+  display: inline-block;
+  width: 50px;
+  height: 50px;
+  line-height: 50px;
+  margin: 0 5px;
+  font-size: 24px;
+  border-radius: 50%; /* 50% makes a square into a circle */
+  transition: transform 0.2s;
+}
+
+/* When the mouse is over a circle, it grows a little */
+.bubble:hover {
+  transform: scale(1.25);
+}
+
+.pink     { background: var(--pink); }
+.mint     { background: var(--mint); }
+.lavender { background: var(--lavender); }
+.peach    { background: var(--peach); }
+
+footer {
+  font-size: 14px;
+  margin-bottom: 20px;
+}
